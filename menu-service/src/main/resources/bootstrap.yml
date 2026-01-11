@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: menu-service
+  profiles:
+    active: dev
+  cloud:
+    nacos:
+      config:
+        server-addr: nacos:8848
+        username: nacos
+        password: nacos
+        namespace: public
+        group: DEFAULT_GROUP
+        file-extension: yaml
+        refresh-enabled: true
+      discovery:
+        server-addr: nacos:8848
+        username: nacos
+        password: nacos
+        namespace: public
+        group: DEFAULT_GROUP

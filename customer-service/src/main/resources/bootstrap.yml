@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: customer-service
+  profiles:
+    active: dev
+  cloud:
+    nacos:
+      config:
+        server-addr: nacos:8848
+        username: nacos
+        password: nacos
+        namespace: public
+        group: DEFAULT_GROUP
+        file-extension: yaml
+        refresh-enabled: true
+        # 共享配置（如果有）
+        # shared-configs:
+        #   - data-id: common.yaml
+        #     group: DEFAULT_GROUP
+        #     refresh: true
+        # 扩展配置（如果有）
+        # extension-configs:
+        #   - data-id: ext.yaml
+        #     group: DEFAULT_GROUP
+        #     refresh: true
+      discovery:
+        server-addr: nacos:8848
+        username: nacos
+        password: nacos
+        namespace: public
+        group: DEFAULT_GROUP
